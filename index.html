@@ -44,16 +44,35 @@
             display: block;
             /*filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.5));*/
         }
+
+        /* Hide mobile image by default on desktop */
+.mobile-only {
+    display: none;
+}
+
+/* On screens 768px or smaller (mobile) */
+@media (max-width: 768px) {
+    .desktop-only {
+        display: none;
+    }
+    .mobile-only {
+        display: block;
+    }
+}
+        
     </style>
 </head>
 <body>
     <div class="container">
         <!-- Replace the src below with your GitHub raw SVG link -->
-        <img 
-            src="https://raw.githubusercontent.com/aalshareif/abmsa/main/pub.svg" 
-            alt="" 
-            class="responsive-svg"
-        >
+
+        <!-- Desktop Image -->
+<img src="https://raw.githubusercontent.com/aalshareif/abmsa/main/pub.svg" alt="" class="responsive-svg desktop-only">
+
+<!-- Mobile Image -->
+<img src="https://raw.githubusercontent.com/aalshareif/abmsa/main/pub-mob.svg" alt="" class="responsive-svg mobile-only">
+
+        
     </div>
 </body>
 </html>
